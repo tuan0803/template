@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ScriptStore — Google Apps Script Templates Chuyên Nghiệp</title>
+  <meta name="description" content="Bộ sưu tập Google Apps Script templates cao cấp giúp tự động hóa Google Sheets, Gmail, Drive và Calendar. Tiết kiệm hàng giờ làm việc mỗi tuần." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%234F8EFF'/><text x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' fill='white' font-size='20' font-family='monospace' font-weight='bold'>S</text></svg>" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <a href="#" class="nav-logo">
+      <div class="nav-logo-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="16 18 22 12 16 6"></polyline>
+          <polyline points="8 6 2 12 8 18"></polyline>
+        </svg>
+      </div>
+      <span class="nav-logo-text">Script<span>Store</span></span>
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#features">Tính năng</a></li>
+      <li><a href="#templates">Templates</a></li>
+      <li><a href="#pricing">Bảng giá</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+
+    <div class="nav-cta">
+      <a href="#templates" class="btn btn-primary" style="padding:10px 20px; font-size:14px;">
+        Xem Templates
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="home">
+    <div class="hero-bg-orbs">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <div class="hero-badge reveal">
+            <span class="hero-badge-dot"></span>
+            Trusted by 1,200+ người dùng Google Workspace
+          </div>
+          <h1 class="hero-title reveal reveal-delay-1">
+            Tự động hóa<br/>
+            <span class="text-gradient">Google Workspace</span><br/>
+            với Script Templates
+          </h1>
+          <p class="hero-subtitle reveal reveal-delay-2">
+            Bộ sưu tập hơn 50+ Google Apps Script templates được viết sẵn — sao chép, dán vào, chạy ngay. Tiết kiệm từ 5–20 giờ làm việc mỗi tuần.
+          </p>
+          <div class="hero-actions reveal reveal-delay-3">
+            <a href="#templates" class="btn btn-primary btn-lg">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+              Khám phá Templates
+            </a>
+            <a href="#features" class="btn btn-secondary btn-lg">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+              Xem tính năng
+            </a>
+          </div>
+
+          <div class="hero-stats reveal reveal-delay-4">
+            <div class="stat-item">
+              <div class="stat-value text-gradient-accent">50+</div>
+              <div class="stat-label">Templates có sẵn</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-value text-gradient-accent">1,200+</div>
+              <div class="stat-label">Người dùng tin dùng</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-value text-gradient-accent">4.9★</div>
+              <div class="stat-label">Đánh giá trung bình</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal reveal-delay-2">
+          <div class="hero-img-wrapper">
+            <img src="assets/hero-mockup.png" alt="Google Apps Script code editor mockup" loading="eager" />
+            <div class="hero-float-card float-card-1">
+              <div class="float-card-label">Thời gian tiết kiệm</div>
+              <div class="float-card-value">18h/tuần</div>
+              <div class="float-card-sub">↑ 340% năng suất</div>
+            </div>
+            <div class="hero-float-card float-card-2">
+              <div class="float-card-label">Script đang chạy</div>
+              <div class="float-card-value" style="color: var(--color-primary);">247</div>
+              <div class="float-card-sub">Hoàn toàn tự động</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SOCIAL PROOF ===================== -->
+  <div class="social-proof">
+    <div class="container">
+      <div class="social-proof-inner">
+        <div class="proof-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          Thanh toán bảo mật 100%
+        </div>
+        <div class="proof-divider"></div>
+        <div class="proof-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          Copy & Paste — Chạy ngay
+        </div>
+        <div class="proof-divider"></div>
+        <div class="proof-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Tải xuống ngay sau mua
+        </div>
+        <div class="proof-divider"></div>
+        <div class="proof-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.61 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Hỗ trợ 1-1 qua Zalo
+        </div>
+        <div class="proof-divider"></div>
+        <div class="proof-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          Cập nhật miễn phí trọn đời
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== FEATURES ===================== -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Tại sao chọn chúng tôi?</span>
+        <h2 class="section-title">Được xây dựng để <span class="text-gradient">tiết kiệm thời gian</span><br/>của bạn</h2>
+        <p class="section-subtitle">Mỗi template được chúng tôi viết và kiểm thử kỹ lưỡng, đảm bảo chạy ngay không cần chỉnh sửa.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card reveal">
+          <div class="feature-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3 class="feature-title">Tiết kiệm 5–20 giờ mỗi tuần</h3>
+          <p class="feature-desc">Các tác vụ lặp đi lặp lại như gửi email, tổng hợp báo cáo, xử lý dữ liệu đều được tự động hóa hoàn toàn.</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-1">
+          <div class="feature-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+          </div>
+          <h3 class="feature-title">Dễ dàng tùy chỉnh</h3>
+          <p class="feature-desc">Code được cấu trúc rõ ràng, có chú thích tiếng Việt đầy đủ — ngay cả người mới cũng có thể sửa theo nhu cầu.</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-2">
+          <div class="feature-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          </div>
+          <h3 class="feature-title">Tài liệu hướng dẫn đầy đủ</h3>
+          <p class="feature-desc">Mỗi template đi kèm hướng dẫn chi tiết từng bước bằng tiếng Việt, video demo và file ví dụ sẵn sàng sử dụng.</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-1">
+          <div class="feature-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 .49-3.51"/></svg>
+          </div>
+          <h3 class="feature-title">Cập nhật miễn phí trọn đời</h3>
+          <p class="feature-desc">Google thay đổi API? Chúng tôi cập nhật. Bạn không bao giờ phải lo về template bị lỗi sau khi mua.</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-2">
+          <div class="feature-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <h3 class="feature-title">Hỗ trợ 1-1 qua Zalo & Telegram</h3>
+          <p class="feature-desc">Gặp khó khăn khi tích hợp? Đội ngũ hỗ trợ phản hồi trong vòng 2 giờ, kể cả cuối tuần.</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-3">
+          <div class="feature-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <h3 class="feature-title">Bản quyền thương mại</h3>
+          <p class="feature-desc">Mua một lần, dùng cho cả tổ chức. Không giới hạn số người dùng nội bộ, không phí ẩn, không ràng buộc.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TEMPLATES ===================== -->
+  <section class="templates" id="templates">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Bộ sưu tập</span>
+        <h2 class="section-title">50+ Templates <span class="text-gradient">sẵn sàng sử dụng</span></h2>
+        <p class="section-subtitle">Tất cả templates được kiểm thử trên Google Workspace thực tế.</p>
+      </div>
+
+      <div class="template-filters reveal">
+        <button class="filter-btn active" data-filter="all" id="filter-all">Tất cả</button>
+        <button class="filter-btn" data-filter="sheets" id="filter-sheets">Google Sheets</button>
+        <button class="filter-btn" data-filter="gmail" id="filter-gmail">Gmail</button>
+        <button class="filter-btn" data-filter="drive" id="filter-drive">Drive</button>
+        <button class="filter-btn" data-filter="calendar" id="filter-calendar">Calendar</button>
+        <button class="filter-btn" data-filter="docs" id="filter-docs">Docs</button>
+      </div>
+
+      <div class="templates-grid" id="templatesGrid">
+
+        <!-- Template 1 -->
+        <div class="template-card reveal" data-category="sheets">
+          <div class="template-preview preview-sheets">
+            <div class="template-preview-icon preview-sheets">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#00E5A0" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/><line x1="9" y1="9" x2="9" y2="21"/></svg>
+            </div>
+          </div>
+          <div class="template-info">
+            <div class="template-tags">
+              <span class="tag">Sheets</span>
+              <span class="tag tag-green">Phổ biến nhất</span>
+            </div>
+            <h3 class="template-name">Báo cáo doanh thu tự động</h3>
+            <p class="template-desc">Tự động tổng hợp doanh thu từ nhiều sheet, tạo báo cáo PDF và gửi email cho quản lý mỗi ngày.</p>
+            <div class="template-footer">
+              <div class="template-price">199.000đ <small>299.000đ</small></div>
+              <a href="#" class="btn-template">
+                Chi tiết
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Template 2 -->
+        <div class="template-card reveal reveal-delay-1" data-category="gmail">
+          <div class="template-preview preview-gmail">
+            <div class="template-preview-icon preview-gmail">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#FF6B6B" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+          </div>
+          <div class="template-badge-new">MỚI</div>
+          <div class="template-info">
+            <div class="template-tags">
+              <span class="tag" style="background:rgba(255,107,107,0.1);color:#FF6B6B;border-color:rgba(255,107,107,0.15)">Gmail</span>
+            </div>
+            <h3 class="template-name">Email Marketing tự động theo lịch</h3>
+            <p class="template-desc">Lên lịch gửi email marketing hàng loạt từ Google Sheets, theo dõi tỷ lệ mở & click tự động.</p>
+            <div class="template-footer">
+              <div class="template-price">249.000đ <small>399.000đ</small></div>
+              <a href="#" class="btn-template">
+                Chi tiết
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Template 3 -->
+        <div class="template-card reveal reveal-delay-2" data-category="drive">
+          <div class="template-preview preview-drive">
+            <div class="template-preview-icon preview-drive">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#4F8EFF" stroke-width="1.5"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+            </div>
+          </div>
+          <div class="template-info">
+            <div class="template-tags">
+              <span class="tag" style="background:rgba(79,142,255,0.1);color:#4F8EFF;border-color:rgba(79,142,255,0.15)">Drive</span>
+            </div>
+            <h3 class="template-name">Sao lưu & tổ chức Drive tự động</h3>
+            <p class="template-desc">Tự động đổi tên, di chuyển và sao lưu files theo cấu trúc thư mục tuỳ chỉnh. Chạy theo trigger thời gian.</p>
+            <div class="template-footer">
+              <div class="template-price">149.000đ</div>
+              <a href="#" class="btn-template">
+                Chi tiết
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Template 4 -->
+        <div class="template-card reveal" data-category="calendar">
+          <div class="template-preview preview-calendar">
+            <div class="template-preview-icon preview-calendar">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#A78BFA" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+          </div>
+          <div class="template-badge-new">MỚI</div>
+          <div class="template-info">
+            <div class="template-tags">
+              <span class="tag" style="background:rgba(167,139,250,0.1);color:#A78BFA;border-color:rgba(167,139,250,0.15)">Calendar</span>
+            </div>
+            <h3 class="template-name">Quản lý lịch làm việc nhóm</h3>
+            <p class="template-desc">Sync lịch từ Google Sheets vào Calendar, gửi nhắc nhở tự động cho từng thành viên trước cuộc họp.</p>
+            <div class="template-footer">
+              <div class="template-price">179.000đ <small>249.000đ</small></div>
+              <a href="#" class="btn-template">
+                Chi tiết
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Template 5 -->
+        <div class="template-card reveal reveal-delay-1" data-category="sheets">
+          <div class="template-preview preview-sheets">
+            <div class="template-preview-icon preview-sheets">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#00E5A0" stroke-width="1.5"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            </div>
+          </div>
+          <div class="template-info">
+            <div class="template-tags">
+              <span class="tag">Sheets</span>
+            </div>
+            <h3 class="template-name">Dashboard KPI thời gian thực</h3>
+            <p class="template-desc">Tự động cập nhật biểu đồ và chỉ số KPI từ nhiều nguồn dữ liệu, refresh mỗi giờ không cần thao tác thủ công.</p>
+            <div class="template-footer">
+              <div class="template-price">299.000đ <small>499.000đ</small></div>
+              <a href="#" class="btn-template">
+                Chi tiết
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Template 6 -->
+        <div class="template-card reveal reveal-delay-2" data-category="docs">
+          <div class="template-preview preview-docs">
+            <div class="template-preview-icon preview-docs">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            </div>
+          </div>
+          <div class="template-info">
+            <div class="template-tags">
+              <span class="tag" style="background:rgba(96,165,250,0.1);color:#60A5FA;border-color:rgba(96,165,250,0.15)">Docs</span>
+            </div>
+            <h3 class="template-name">Tạo hợp đồng / báo giá tự động</h3>
+            <p class="template-desc">Điền thông tin vào Sheets → Script tự điền vào template Docs → Xuất PDF → Gửi email cho khách hàng.</p>
+            <div class="template-footer">
+              <div class="template-price">229.000đ</div>
+              <a href="#" class="btn-template">
+                Chi tiết
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div style="text-align:center; margin-top:48px;" class="reveal">
+        <a href="#" class="btn btn-secondary btn-lg">
+          Xem tất cả 50+ templates
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PRICING ===================== -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Bảng giá</span>
+        <h2 class="section-title">Chọn gói phù hợp với <span class="text-gradient">nhu cầu của bạn</span></h2>
+        <p class="section-subtitle">Mua một lần, dùng mãi mãi. Không phí thuê bao hàng tháng.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Starter -->
+        <div class="pricing-card reveal">
+          <div class="pricing-name">Starter</div>
+          <div class="pricing-price">
+            <span class="price-currency">₫</span>
+            <span class="price-amount">199K</span>
+            <div class="price-period">1 template theo chọn</div>
+          </div>
+          <p class="pricing-desc">Phù hợp để thử nghiệm nếu bạn chỉ cần giải quyết 1 bài toán cụ thể.</p>
+          <div class="pricing-divider"></div>
+          <ul class="pricing-features">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              1 template tùy chọn
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Hướng dẫn sử dụng PDF
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Cập nhật 6 tháng
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Hỗ trợ qua email
+            </li>
+          </ul>
+          <a href="#" class="btn btn-secondary">Mua ngay Starter</a>
+        </div>
+
+        <!-- Pro (featured) -->
+        <div class="pricing-card featured reveal reveal-delay-1">
+          <div class="pricing-badge">Phổ biến nhất</div>
+          <div class="pricing-name">Pro</div>
+          <div class="pricing-price">
+            <span class="price-currency">₫</span>
+            <span class="price-amount">799K</span>
+            <div class="price-period">5 templates tùy chọn</div>
+          </div>
+          <p class="pricing-desc">Tiết kiệm 40% so với mua lẻ. Lý tưởng cho cá nhân và startups.</p>
+          <div class="pricing-divider"></div>
+          <ul class="pricing-features">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              5 templates tùy chọn
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Hướng dẫn PDF + Video
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Cập nhật trọn đời
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Hỗ trợ 1-1 qua Zalo
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Bản quyền thương mại
+            </li>
+          </ul>
+          <a href="#" class="btn btn-primary">Mua ngay Pro</a>
+        </div>
+
+        <!-- Bundle -->
+        <div class="pricing-card reveal reveal-delay-2">
+          <div class="pricing-name">Bundle</div>
+          <div class="pricing-price">
+            <span class="price-currency">₫</span>
+            <span class="price-amount">1.999K</span>
+            <div class="price-period">Toàn bộ thư viện</div>
+          </div>
+          <p class="pricing-desc">Toàn bộ 50+ templates + templates mới ra mắt. Tốt nhất cho doanh nghiệp.</p>
+          <div class="pricing-divider"></div>
+          <ul class="pricing-features">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              50+ templates toàn bộ
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Templates mới ra mắt
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Cập nhật trọn đời
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Hỗ trợ 1-1 ưu tiên
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Custom theo yêu cầu (2h)
+            </li>
+          </ul>
+          <a href="#" class="btn btn-ghost">Mua ngay Bundle</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Phản hồi khách hàng</span>
+        <h2 class="section-title">Hơn 1,200+ người đã <span class="text-gradient">tiết kiệm thời gian</span></h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+          </div>
+          <p class="testimonial-text">Template báo cáo doanh thu giúp tôi tiết kiệm gần 3 tiếng mỗi ngày. Trước đây tôi phải copy-paste thủ công từ 5 sheet khác nhau, giờ mọi thứ tự động hoàn toàn!</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg,#4F8EFF,#7B61FF)">T</div>
+            <div>
+              <div class="author-name">Nguyễn Minh Tuấn</div>
+              <div class="author-role">Kế toán trưởng · Công ty CP XYZ</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal reveal-delay-1">
+          <div class="testimonial-stars">
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+          </div>
+          <p class="testimonial-text">Mua gói Bundle và không hối hận chút nào. Template tạo hợp đồng tự động đã thay đổi hoàn toàn quy trình làm việc của team sales chúng tôi.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg,#00E5A0,#4F8EFF)">L</div>
+            <div>
+              <div class="author-name">Trần Thị Lan</div>
+              <div class="author-role">Sales Manager · Startup ABC</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal reveal-delay-2">
+          <div class="testimonial-stars">
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+          </div>
+          <p class="testimonial-text">Code rất sạch, có chú thích rõ ràng. Tôi không biết lập trình nhưng vẫn tùy chỉnh được dễ dàng. Support cũng rất nhiệt tình, phản hồi trong vài phút.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg,#F59E0B,#EF4444)">H</div>
+            <div>
+              <div class="author-name">Phạm Văn Hùng</div>
+              <div class="author-role">Operations Manager · SME</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FAQ ===================== -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Câu hỏi thường gặp</span>
+        <h2 class="section-title">Bạn đang thắc mắc <span class="text-gradient">điều gì?</span></h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item reveal" id="faq-1">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-1">
+            Tôi có cần biết lập trình để dùng templates không?
+            <div class="faq-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </div>
+          </button>
+          <div class="faq-answer" id="faq-answer-1" role="region">
+            <div class="faq-answer-inner">
+              Không cần! Tất cả templates đều có hướng dẫn cài đặt từng bước cực kỳ chi tiết. Bạn chỉ cần copy code, dán vào Google Apps Script editor và chạy — chỉ mất khoảng 5–10 phút. Nếu gặp khó khăn, đội hỗ trợ luôn sẵn sàng giúp đỡ.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal reveal-delay-1" id="faq-2">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-2">
+            Tôi có thể dùng templates cho dự án thương mại không?
+            <div class="faq-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </div>
+          </button>
+          <div class="faq-answer" id="faq-answer-2" role="region">
+            <div class="faq-answer-inner">
+              Có! Tất cả templates đều đi kèm bản quyền thương mại. Bạn có thể dùng cho công ty, khách hàng hoặc tích hợp vào sản phẩm của mình mà không cần xin phép thêm.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal" id="faq-3">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-3">
+            Templates có được cập nhật khi Google thay đổi API không?
+            <div class="faq-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </div>
+          </button>
+          <div class="faq-answer" id="faq-answer-3" role="region">
+            <div class="faq-answer-inner">
+              Có. Chúng tôi theo dõi sát sao các thay đổi từ phía Google. Khi có cập nhật ảnh hưởng đến templates, chúng tôi sẽ vá và gửi phiên bản mới cho bạn hoàn toàn miễn phí.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal reveal-delay-1" id="faq-4">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-4">
+            Sau khi mua, tôi nhận được gì?
+            <div class="faq-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </div>
+          </button>
+          <div class="faq-answer" id="faq-answer-4" role="region">
+            <div class="faq-answer-inner">
+              Bạn sẽ nhận ngay: (1) File .gs chứa code script, (2) Hướng dẫn PDF từng bước, (3) File ví dụ Google Sheets để thực hành, và (4) Video demo (với gói Pro/Bundle). Tất cả được gửi qua email trong vòng 5 phút sau thanh toán.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal" id="faq-5">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-5">
+            Có chính sách hoàn tiền không?
+            <div class="faq-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </div>
+          </button>
+          <div class="faq-answer" id="faq-answer-5" role="region">
+            <div class="faq-answer-inner">
+              Chúng tôi bảo đảm hoàn tiền 100% trong 7 ngày nếu template không hoạt động đúng như mô tả, hoặc nếu bạn không thể cài đặt dù đã nhận hỗ trợ kỹ thuật. Chúng tôi muốn bạn 100% hài lòng.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item reveal reveal-delay-1" id="faq-6">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-6">
+            Tôi có thể yêu cầu template tùy chỉnh không?
+            <div class="faq-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </div>
+          </button>
+          <div class="faq-answer" id="faq-answer-6" role="region">
+            <div class="faq-answer-inner">
+              Có! Gói Bundle bao gồm 2 giờ custom miễn phí. Các gói khác có thể đặt dịch vụ custom riêng với báo giá theo yêu cầu. Liên hệ Zalo để được tư vấn chi tiết.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA BANNER ===================== -->
+  <section class="cta-banner">
+    <div class="container">
+      <div class="reveal">
+        <h2>Bắt đầu <span class="text-gradient">tự động hóa</span> ngay hôm nay</h2>
+        <p>Tham gia cùng 1,200+ người đã tiết kiệm hàng trăm giờ làm việc mỗi năm.</p>
+        <div class="cta-actions">
+          <a href="#templates" class="btn btn-primary btn-lg">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+            Khám phá Templates
+          </a>
+          <a href="mailto:support@scriptstore.vn" class="btn btn-secondary btn-lg">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            Liên hệ tư vấn
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <a href="#" class="nav-logo">
+              <div class="nav-logo-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              </div>
+              <span class="nav-logo-text">Script<span>Store</span></span>
+            </a>
+          </div>
+          <p class="footer-tagline">Google Apps Script templates chuyên nghiệp giúp bạn tự động hóa công việc và lấy lại thời gian.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Templates</h4>
+          <ul>
+            <li><a href="#">Google Sheets</a></li>
+            <li><a href="#">Gmail</a></li>
+            <li><a href="#">Google Drive</a></li>
+            <li><a href="#">Calendar</a></li>
+            <li><a href="#">Google Docs</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Công ty</h4>
+          <ul>
+            <li><a href="#">Giới thiệu</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Affiliate</a></li>
+            <li><a href="#">Bảng giá</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Hỗ trợ</h4>
+          <ul>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Hướng dẫn cài đặt</a></li>
+            <li><a href="#">Liên hệ</a></li>
+            <li><a href="#">Chính sách hoàn tiền</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2025 <a href="#">ScriptStore</a>. Được xây dựng với ♥ tại Việt Nam.</p>
+        <div class="footer-social">
+          <!-- Facebook -->
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <!-- YouTube -->
+          <a href="#" class="social-link" aria-label="YouTube">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58a2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58zM9.75 15.02V8.98L15.5 12l-5.75 3.02z"/></svg>
+          </a>
+          <!-- Zalo-like icon (using message icon) -->
+          <a href="#" class="social-link" aria-label="Zalo">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
